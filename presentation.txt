@@ -1,0 +1,15 @@
+MON PREMIER PROJET INFORMATIQUE
+
+Nom : Abib Diarra
+
+Objectif :
+Apprendre à utiliser GitHub et progresser en programmation.
+
+Mes compétences à développer :
+1. Git et GitHub
+2. Programmation C++
+3. Développement web
+4. Création de logiciels
+
+Mon ambition :
+Devenir compétent dans le domaine informatique.
