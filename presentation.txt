@@ -13,3 +13,7 @@ Mes compétences à développer :
 
 Mon ambition :
 Devenir compétent dans le domaine informatique.
+
+Mon apprentissage Git :
+
+Jour 5 : J'apprends à modifier, enregistrer et publier mes projets avec Git et GitHub
