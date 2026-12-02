@@ -1,0 +1,4 @@
+Mon premier travail sur une branche Git.
+
+Je découvre comment développer une fonctionnalité
+sans modifier directement la branche principale.
