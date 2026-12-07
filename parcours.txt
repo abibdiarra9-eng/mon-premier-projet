@@ -1,0 +1,11 @@
+MON PARCOURS GIT ET GITHUB
+
+Jour 1 : Découverte de Git et GitHub.
+Jour 2 : Installation et configuration de Git.
+Jour 3 : Configuration de mon identité Git.
+Jour 4 : Clonage de mon premier dépôt.
+Jour 5 : Modification et publication de fichiers.
+Jour 6 : Création et fusion de branches.
+Jour 7 : Réalisation d'un mini-projet.
+
+Mon objectif : devenir autonome dans la gestion de projets avec Git et GitHub.
